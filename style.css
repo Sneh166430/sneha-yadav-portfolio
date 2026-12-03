@@ -1,0 +1,412 @@
+
+/* =====================================
+   SNEHA YADAV — PREMIUM PORTFOLIO
+   Dark Navy | Purple | Cyan
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #070914;
+  --bg-light: #0d1224;
+  --card: rgba(19, 25, 48, 0.78);
+  --purple: #a855f7;
+  --purple-light: #c084fc;
+  --cyan: #22d3ee;
+  --white: #f4f5ff;
+  --muted: #a1a8c3;
+  --border: rgba(168, 85, 247, 0.22);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(112, 47, 190, 0.18), transparent 40%),
+    radial-gradient(ellipse at 85% 35%, rgba(34, 211, 238, 0.09), transparent 35%),
+    var(--bg);
+  color: var(--white);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--purple);
+  color: white;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+button {
+  font: inherit;
+}
+
+/* NAVIGATION */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 18px 7%;
+  background: rgba(7, 9, 20, 0.88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+nav a {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 0 9px;
+}
+
+nav a:hover {
+  color: var(--cyan);
+}
+
+.logo {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, var(--purple-light), var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 90px 8%;
+  scroll-margin-top: 80px;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Outfit', sans-serif;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: clamp(2.7rem, 7vw, 5.4rem);
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 18px;
+}
+
+h3 {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--purple-light), var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* HERO */
+
+#home, .hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+}
+
+.hero-tag, .tag {
+  display: inline-block;
+  padding: 8px 17px;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  color: var(--cyan);
+  background: rgba(34, 211, 238, 0.07);
+  font-size: 0.85rem;
+  margin-bottom: 22px;
+}
+
+#home h1, .hero h1 {
+  max-width: 950px;
+  margin-bottom: 22px;
+}
+
+#home h1 span, .hero h1 span {
+  background: linear-gradient(90deg, var(--purple-light), var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#home p, .hero p {
+  max-width: 720px;
+  font-size: 1.12rem;
+}
+
+/* BUTTONS */
+
+.btn, .button, .cta {
+  display: inline-block;
+  padding: 13px 25px;
+  border-radius: 9px;
+  background: linear-gradient(110deg, var(--purple), #6d5dfc);
+  color: white;
+  font-weight: 700;
+  border: 1px solid transparent;
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.22);
+  transition: 0.3s ease;
+  margin: 8px 8px 8px 0;
+}
+
+.btn:hover, .button:hover, .cta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 32px rgba(34, 211, 238, 0.3);
+  border-color: var(--cyan);
+}
+
+/* CARDS AND GRIDS */
+
+.grid, .cards, .projects-grid, .skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+}
+
+.card, .project-card, .skill-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  padding: 27px;
+  backdrop-filter: blur(12px);
+  transition: transform 0.35s ease, border-color 0.35s ease,
+              box-shadow 0.35s ease;
+  height: 100%;
+}
+
+.card:hover, .project-card:hover, .skill-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--cyan);
+  box-shadow: 0 12px 40px rgba(116, 65, 200, 0.17);
+}
+
+.card h3, .project-card h3 {
+  color: var(--white);
+}
+
+.card p, .project-card p {
+  font-size: 0.94rem;
+}
+
+/* PROJECT LINKS */
+
+.card a, .project-card a, .project-link {
+  color: var(--cyan);
+  font-weight: 600;
+}
+
+.card a:hover, .project-card a:hover {
+  color: var(--purple-light);
+}
+
+/* ABOUT */
+
+#about {
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(112, 47, 190, 0.055),
+    transparent
+  );
+}
+
+#about p {
+  max-width: 900px;
+  margin: 0 auto 18px;
+  font-size: 1.03rem;
+}
+
+/* RESEARCH AND PUBLICATIONS */
+
+#research, #publications {
+  background: rgba(255, 255, 255, 0.012);
+}
+
+.paper, .publication {
+  border-left: 3px solid var(--purple);
+  padding: 18px 22px;
+  margin: 15px 0;
+  background: rgba(168, 85, 247, 0.055);
+  border-radius: 0 12px 12px 0;
+}
+
+/* DASHBOARDS AND TECHNOLOGY */
+
+#dashboards, #technology {
+  position: relative;
+}
+
+#technology .card:hover {
+  box-shadow: 0 0 35px rgba(34, 211, 238, 0.13);
+}
+
+/* STATUS LABELS */
+
+.status, .badge {
+  display: inline-block;
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--cyan);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  background: rgba(34, 211, 238, 0.08);
+  padding: 5px 10px;
+  border-radius: 30px;
+  margin: 5px 0 12px;
+}
+
+/* SKILLS AND CERTIFICATIONS */
+
+.skill, .certificate {
+  padding: 14px 17px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: rgba(19, 25, 48, 0.65);
+  color: var(--muted);
+}
+
+/* CONTACT */
+
+#contact {
+  text-align: center;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(112, 47, 190, 0.14),
+    transparent 65%
+  );
+}
+
+#contact a {
+  color: var(--cyan);
+  margin: 8px 12px;
+  display: inline-block;
+  font-weight: 600;
+}
+
+#contact a:hover {
+  color: var(--purple-light);
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 28px 15px;
+  background: #050711;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--purple), var(--cyan));
+  border-radius: 10px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+section {
+  animation: fadeUp 0.8s ease both;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  nav {
+    padding: 15px 5%;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 0.78rem;
+    margin: 4px 6px;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  #home, .hero {
+    min-height: 75vh;
+  }
+
+  h1 {
+    letter-spacing: -1px;
+  }
+
+  .grid, .cards, .projects-grid, .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card, .project-card, .skill-card {
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
